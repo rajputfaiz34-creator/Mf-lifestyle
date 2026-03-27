@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Affiliate Landing Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen">
+    <!-- Header Section -->
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 shadow-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+                <!-- Profile Section -->
+                <div class="flex items-center space-x-4">
+                    <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full shadow-lg flex items-center justify-center">
+                        <i class="fas fa-user text-2xl text-white"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-gray-900">TechGuru</h1>
+                        <p class="text-sm text-gray-500 flex items-center">
+                            <i class="fas fa-users mr-1"></i>
+                            12.5K Followers
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Buttons -->
+                <div class="flex flex-col sm:flex-row gap-2 sm:gap-3">
+                    <button class="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white px-6 py-2 rounded-full font-medium shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200 flex items-center justify-center">
+                        <i class="fas fa-plus mr-2"></i>Follow
+                    </button>
+                    <button class="border border-gray-300 hover:border-gray-400 bg-white text-gray-700 px-6 py-2 rounded-full font-medium shadow-sm hover:shadow-md transition-all duration-200 flex items-center justify-center">
+                        <i class="fas fa-envelope mr-2"></i>Contact
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <!-- Hero Section - Featured Product -->
+        <section id="hero-section" class="mb-12">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300">
+                <div class="p-8 lg:p-12">
+                    <div class="flex flex-col lg:flex-row items-center gap-8">
+                        <!-- Product Image -->
+                        <div class="flex-shrink-0 w-full lg:w-1/2">
+                            <div class="relative group">
+                                <img id="hero-image" src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=500&h=500&fit=crop" alt="Featured Product" class="w-full h-80 lg:h-96 object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-300">
+                                <div class="absolute top-4 right-4 bg-gradient-to-r from-yellow-400 to-orange-500 text-white px-3 py-1 rounded-full text-sm font-bold shadow-lg">
+                                    <i class="fas fa-crown mr-1"></i>Featured
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product Info -->
+                        <div class="lg:w-1/2 space-y-6">
+                            <div>
+                                <h2 id="hero-title" class="text-3xl lg:text-4xl font-bold bg-gradient-to-r from-gray-900 to-gray-700 bg-clip-text text-transparent mb-3">
+                                    Wireless Noise Cancelling Headphones
+                                </h2>
+                                <p id="hero-desc" class="text-gray-600 text-lg leading-relaxed">
+                                    Premium wireless headphones with active noise cancellation, 30-hour battery life, and crystal-clear sound quality.
+                                </p>
+                            </div>
+                            <div class="space-y-4">
+                                <div class="flex items-center">
+                                    <span id="hero-price" class="text-4xl font-bold text-gray-900">$199</span>
+                                    <span class="ml-4 text-sm text-gray-500 line-through">$299</span>
+                                </div>
+                                <a href="https://amazon.com" target="_blank" class="block w-full bg-gradient-to-r from-orange-500 to-red-600 hover:from-orange-600 hover:to-red-700 text-white font-bold py-4 px-8 rounded-2xl text-xl shadow-xl hover:shadow-2xl transform hover:-translate-y-1 transition-all duration-300 text-center flex items-center justify-center">
+                                    <i class="fas fa-shopping-cart mr-3 text-lg"></i>
+                                    Buy on Amazon
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Grid -->
+        <section class="mb-16">
+            <div class="flex items-center justify-between mb-8">
+                <h2 class="text-3xl font-bold bg-gradient-to-r from-gray-900 to-gray-700 bg-clip-text text-transparent">
+                    <i class="fas fa-th-large mr-3"></i>Featured Products
+                </h2>
+                <a href="#" class="text-blue-600 hover:text-blue-700 font-semibold flex items-center">
+                    View All <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+            
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Products will be populated by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Admin Dashboard - Footer -->
+    <footer class="bg-gradient-to-r from-gray-900 to-gray-800 text-white py-12 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <!-- Stats Cards -->
+                <div class="bg-white/10 backdrop-blur-md rounded-2xl p-8 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                    <div class="flex items-center">
+                        <div class="p-3 bg-blue-500 rounded-xl">
+                            <i class="fas fa-mouse-pointer text-2xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <p class="text-gray-300 text-sm uppercase tracking-wider">Total Clicks</p>
+                            <p class="text-3xl font-bold">24,567</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-md rounded-2xl p-8 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                    <div class="flex items-center">
+                        <div class="p-3 bg-green-500 rounded-xl">
+                            <i class="fas fa-user-friends text-2xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <p class="text-gray-300 text-sm uppercase tracking-wider">Unique Visitors</p>
+                            <p class="text-3xl font-bold">8,234</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-md rounded-2xl p-8 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                    <div class="flex items-center">
+                        <div class="p-3 bg-purple-500 rounded-xl">
+                            <i class="fas fa-chart-line text-2xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <p class="text-gray-300 text-sm uppercase tracking-wider">Conversion Rate</p>
+                            <p class="text-3xl font-bold text-green-400">3.42%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center border-t border-white/20 pt-8">
+                <p class="text-gray-400">&copy; 2024 TechGuru Affiliate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Product data
+        const products = [
+            {
+                id: 'product1',
+                title: 'Wireless Noise Cancelling Headphones',
+                price: '$199',
+                image: 'https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400&h=400&fit=crop',
+                desc: 'Premium wireless headphones with active noise cancellation'
+            },
+            {
+                id: 'product2',
+                title: '4K Smart TV 65"',
+                price: '$899',
+                image: 'https://images.unsplash.com/photo-1593928678448-e39bd1183e8e?w=400&h=400&fit=crop',
+                desc: 'Ultra HD 4K Smart TV with HDR and voice control'
+            },
+            {
+                id: 'product3',
+                title: 'Mechanical Gaming Keyboard',
+                price: '$129',
+                image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=400&fit=crop',
+                desc: 'RGB backlit mechanical keyboard with hot-swappable switches'
+            },
+            {
+                id: 'product4',
+                title: 'Wireless Gaming Mouse',
+                price: '$79',
+                image: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=400&fit=crop',
+                desc: 'High precision gaming mouse with 16K DPI sensor'
+            },
+            {
+                id: 'product5',
+                title: 'Portable SSD 2TB',
+                price: '$249',
+                image: 'https://images.unsplash.com/photo-1588067605255-7291c0e056f5?w=400&h=400&fit=crop',
+                desc: 'Ultra-fast portable SSD with USB-C and 2000MB/s speed'
+            },
+            {
+                id: 'product6',
+                title: 'Smart Fitness Tracker',
+                price: '$99',
+                image: 'https://images.unsplash.com/photo-1570975184081-691f9a1c7f47?w=400&h=400&fit=crop',
+                desc: 'Advanced fitness tracker with heart rate and GPS'
+            },
+            {
+                id: 'product7',
+                title: 'Bluetooth Speaker',
+                price: '$149',
+                image: 'https://images.unsplash.com/photo-1611593731759-9d3d6d7c8e3f?w=400&h=400&fit=crop',
+                desc: 'Premium portable Bluetooth speaker with 360° sound'
+            },
+            {
+                id: 'product8',
+                title: 'Gaming Laptop RTX 4070',
+                price: '$1,899',
+                image: 'https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400&h=400&fit=crop',
+                desc: 'High-performance gaming laptop with RTX 4070 GPU'
+            }
+        ];
+
+        // Get highlighted product from URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const highlightedId = urlParams.get('id');
+        const highlightedProduct = products.find(p => p.id === highlightedId);
+
+        // Update hero section if highlighted product exists
+        if (highlightedProduct) {
+            document.getElementById('hero-image').src = highlightedProduct.image;
+            document.getElementById('hero-title').textContent = highlightedProduct.title;
+            document.getElementById('hero-desc').textContent = highlightedProduct.desc;
+            document.getElementById('hero-price').textContent = highlightedProduct.price;
+        }
+
+        // Filter products for grid (exclude highlighted product)
+        const gridProducts = highlightedProduct 
+            ? products.filter(p => p.id !== highlightedProduct.id)
+            : products.slice(0, 8);
+
+        // Generate product grid
+        function renderProductGrid(products) {
+            const gridContainer = document.getElementById('product-grid');
+            gridContainer.innerHTML = products.map(product => `
+                <div class="group bg-white rounded-2xl shadow-lg hover:shadow-2xl overflow-hidden transition-all duration-300 hover:-translate-y-2 cursor-pointer border border-gray-100 hover:border-blue-200">
+                    <div class="relative overflow-hidden">
+                        <img src="${product.image}" alt="${product.title}" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-3 right-3 bg-white/90 hover:bg-white text-gray-900 px-3 py-1 rounded-full text-xs font-bold shadow-md backdrop-blur-sm">
+                            <i class="fas fa-eye mr-1"></i>View
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg text-gray-900 mb-2 line-clamp-2 group-hover:text-blue-600 transition-colors">${product.title}</h3>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-gray-900">${product.price}</span>
+                            <button class="bg-gradient-to-r from-orange-500 to-red-600 hover:from-orange-600 hover:to-red-700 text-white px-4 py-2 rounded-xl font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">
+                                <i class="fas fa-external-link-alt mr-1"></i>Amazon
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            renderProductGrid(gridProducts);
+        });
+
+        // Smooth scroll and animations
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
